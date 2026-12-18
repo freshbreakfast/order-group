@@ -1,6 +1,6 @@
 // 分類與 emoji 對照表
 const categoryEmojis = {
-    "熱門商品": "🔥",
+    "新品&年貨": "🔥",
     "餅.pizza.麵包": "🥯",
     "豬肉類": "🐷",
     "雞肉類": "🐔",
@@ -38,7 +38,7 @@ const items = [
         storage: "冷凍",
         photo: "https://i.postimg.cc/Kjy0RC9b/image.jpg"
     }, {
-        category: ["豬肉類", "熱門商品"],
+        category: ["豬肉類"],
         model: "1-00003",
         name: "全肉豬排",
         desc: "鮮到味 非組合肉 50g＊20片",
@@ -170,7 +170,7 @@ const items = [
         photo: "https://i.postimg.cc/2j2WqP9x/image.jpg"
     },
     {
-        category: ["雞肉類", "熱門商品"],
+        category: ["雞肉類"],
         model: "1-00023",
         name: "紐奧良雞腿排",
         desc: "10片",
@@ -213,7 +213,7 @@ const items = [
         photo: "https://i.postimg.cc/15W28KnT/2.jpg"
     },
     {
-    category: ["雞肉類", "熱門商品"],
+        category: ["雞肉類"],
         model: "1-00088",
         name: "麥克雞塊",
         desc: "1kg",
@@ -224,7 +224,7 @@ const items = [
         photo: "https://i.postimg.cc/7YjJ9b42/ji-kuai.png"
     },
     {   
-            category: ["雞肉類", "熱門商品"],
+        category: ["雞肉類"],
         model: "1-00087",
         name: "銷魂雞塊",
         desc: "1kg",
@@ -279,7 +279,7 @@ const items = [
         photo: "https://i.postimg.cc/7ZCSrmVn/香香雞.jpg"
     },
     {
-        category: ["餅.pizza.麵包", "熱門商品"],
+        category: ["餅.pizza.麵包"],
         model: "2-00013",
         name: "港式蘿蔔糕",
         desc: "18片",
@@ -287,10 +287,10 @@ const items = [
         groupPrice: 205,
         retailPrice: 225,
         storage: "冷藏",
-        photo: "https://i.postimg.cc/Y9Lk2sCt/image.jpg"
+        photo: "https://i.postimg.cc/y6Zbqs3K/luo-bo-gao1.jpg"
     },
     {
-        category: ["餅.pizza.麵包", "熱門商品"],
+        category: ["餅.pizza.麵包"],
         model: "1-00011",
         name: "蛋餅皮(原味)30片",
         desc: "鮮到味 30片",
@@ -323,7 +323,7 @@ const items = [
         photo: "https://i.postimg.cc/Dwg9djGb/10.jpg"
     },
     {
-        category: ["餅.pizza.麵包", "熱門商品"],
+        category: ["餅.pizza.麵包"],
         model: "1-00030",
         name: "蔥酥餅",
         desc: "鮮到味 10片",
@@ -334,7 +334,7 @@ const items = [
         photo: "https://i.postimg.cc/dVJqR649/image.jpg"
     },
     {
-        category: ["餅.pizza.麵包", "熱門商品"],
+        category: ["餅.pizza.麵包"],
         model: "1-00031",
         name: "千層三星蔥餅",
         desc: "5片",
@@ -554,7 +554,7 @@ const items = [
         photo: "https://i.postimg.cc/y8GF3DTs/1.png"
     },
     {
-        category: ["鐵板麵", "熱門商品"],
+        category: ["鐵板麵"],
         model: "2-00001",
         name: "黑胡椒醬(含麵)",
         desc: "140g",
@@ -583,7 +583,7 @@ const items = [
         groupPrice : 75,
         retailPrice: 80,
         storage: "冷藏",
-        photo: "https://i.postimg.cc/59Xf9VCK/image.jpg"
+        photo: "https://i.postimg.cc/nVwZcH0d/dou-jiang-er-mu-zi-tang.jpg"
     },
     {
         category: ["飲品"],
@@ -594,7 +594,7 @@ const items = [
         groupPrice : 75,
         retailPrice: 80,
         storage: "冷藏",
-        photo: "https://i.postimg.cc/xCfrQVrg/image.jpg"
+        photo: "https://i.postimg.cc/YSdhd165/dou-jiang.jpg"
     },
     {
         category: ["飲品"],
@@ -605,7 +605,7 @@ const items = [
         groupPrice: 50,
         retailPrice: 55,
         storage: "冷藏",
-        photo: "https://i.postimg.cc/HW6zW0dt/image.jpg"
+        photo: "https://i.postimg.cc/dtX3hRt2/yi-ren-jiang.jpg"
     },
     {
         category: ["飲品"],
@@ -830,12 +830,45 @@ const items = [
     {
         category: ["飲品"],
         model: "2-00015",
-        name: "二木子金黃南瓜非基改豆漿-有蓋",
+        name: "二木子金黃南瓜豆漿-有蓋",
         desc: "2包以上特價80/包 2500m",
         unit: "包",
         groupPrice : 95,
         retailPrice: 125,
         storage: "冷藏",
         photo: "https://i.postimg.cc/kGN8CbxL/nan-gua-dou-jiang.jpg"
+    },     
+ {
+        category: ["新品&年貨"],
+        model: "2-00015",
+        name: "牛肉麵",
+        desc: "美國頂級牛腱心500g",
+        unit: "包",
+        groupPrice : 220,
+        retailPrice: 280,
+        storage: "冷凍",
+        photo: "https://i.postimg.cc/bYVN50nF/niu-rou-mian.png"
     },        
+ {
+        category: ["新品&年貨"],
+        model: "2-00015",
+        name: "豬腳丁",
+        desc: "1.6kg",
+        unit: "包",
+        groupPrice : 355,
+        retailPrice: 390,
+        storage: "冷凍",
+        photo: "https://i.postimg.cc/zvHm6hZ3/zhu-jiao-ding.png"
+    },        
+{
+        category: ["新品&年貨"],
+        model: "2-00015",
+        name: "金相御滷",
+        desc: "5小包",
+        unit: "組",
+        groupPrice : 180,
+        retailPrice: 210,
+        storage: "冷凍",
+        photo: "https://i.postimg.cc/3NG8pVwq/jin-xiang-yu-lu.png"
+    },
     ];
