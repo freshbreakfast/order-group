@@ -583,7 +583,7 @@ const items = [
         groupPrice : 75,
         retailPrice: 80,
         storage: "冷藏",
-        photo: "https://i.postimg.cc/nVwZcH0d/dou-jiang-er-mu-zi-tang.jpg"
+        photo: "https://i.postimg.cc/RVFgwK9H/dou-jiang-you-tang.jpg"
     },
     {
         category: ["飲品"],
