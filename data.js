@@ -856,7 +856,7 @@ const items = [
         desc: "1.6kg",
         unit: "包",
         groupPrice : 355,
-        retailPrice: 390,
+        retailPrice: 400,
         storage: "冷凍",
         photo: "https://i.postimg.cc/zvHm6hZ3/zhu-jiao-ding.png"
     },        
