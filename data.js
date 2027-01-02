@@ -869,6 +869,6 @@ const items = [
         groupPrice : 180,
         retailPrice: 210,
         storage: "冷凍",
-        photo: "https://i.postimg.cc/3NG8pVwq/jin-xiang-yu-lu.png"
+        photo: "https://i.postimg.cc/bvcY0QvN/lu-rou.png"
     },
     ];
