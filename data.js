@@ -836,7 +836,7 @@ const items = [
         groupPrice : 95,
         retailPrice: 125,
         storage: "冷藏",
-        photo: "https://i.postimg.cc/kGN8CbxL/nan-gua-dou-jiang.jpg"
+        photo: "https://i.postimg.cc/wv4kZxZc/nan-gua-dou-jiang1.jpg"
     },     
  {
         category: ["新品&年貨"],
@@ -863,7 +863,7 @@ const items = [
 {
         category: ["新品&年貨"],
         model: "2-00015",
-        name: "金相御滷",
+        name: "金香御滷",
         desc: "5小包",
         unit: "組",
         groupPrice : 180,
