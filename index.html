@@ -55,12 +55,14 @@
         }
 
         /* 讓圖片寬度隨容器縮放，不超過 100% */
-        .item img {
-            max-width: 100%;
-            height: auto;
-            border-radius: 6px;
-            margin: 10px 0;
-        }
+.item img {
+    width: 100%;
+    aspect-ratio: 1 / 1;
+    object-fit: cover;
+    display: block;
+    border-radius: 6px;
+    margin: 10px 0;
+         }
 
         .name {
             font-weight: bold;
